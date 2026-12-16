@@ -1,0 +1,15 @@
+# virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# your personal data
+expenses.csv
+
+# secrets / editor
+.env
+.vscode/
